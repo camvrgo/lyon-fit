@@ -1,0 +1,6 @@
+{
+  "name": "Lyon Fitness",
+  "description": "Uma landing page de alta performance, imersiva e de conversão para a academia premium Lyon Fitness, em preto, branco e amarelo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
